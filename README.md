@@ -461,3 +461,7 @@ Digital Heroes: `digitalheroesco.com`
 Nayana Chafekar
 
 Full Stack / MERN Stack Developer
+
+## AI Usage
+
+I used AI as a supporting tool during this task to clarify requirements, brainstorm implementation approaches, review code structure, and troubleshoot issues during development. I reviewed the suggestions before using them and adapted the implementation, UI, documentation, refactoring example, migration plan, and engineering decisions based on my own understanding of the task. I manually reviewed and verified the final work and made changes where needed.
